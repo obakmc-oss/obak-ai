@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- বাইরের নিয়ন রিং -->
+    <path
+        android:pathData="M54,28a26,26 0 1,0 0,52a26,26 0 1,0 0,-52"
+        android:strokeColor="#22D3EE"
+        android:strokeWidth="3"
+        android:strokeAlpha="0.9" />
+
+    <!-- ভেতরের ভাসমান অর্ব -->
+    <path
+        android:pathData="M54,42a12,12 0 1,0 0,24a12,12 0 1,0 0,-24"
+        android:fillColor="#22D3EE" />
+
+    <!-- উজ্জ্বল আলো -->
+    <path
+        android:pathData="M50,44a4,4 0 1,0 0,8a4,4 0 1,0 0,-8"
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.9" />
+
+    <!-- ছোট উপগ্রহ বিন্দু -->
+    <path
+        android:pathData="M80,54a3,3 0 1,0 0,6a3,3 0 1,0 0,-6"
+        android:fillColor="#A78BFA" />
+</vector>

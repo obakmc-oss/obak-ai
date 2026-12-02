@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OBAK AI</string>
+
+    <string name="nav_home">হোম</string>
+    <string name="nav_chat">চ্যাট</string>
+    <string name="nav_mic">মাইক</string>
+    <string name="nav_settings">সেটিংস</string>
+    <string name="nav_updates">আপডেট</string>
+
+    <string name="greeting_morning">শুভ সকাল, বস</string>
+    <string name="greeting_day">শুভ দুপুর, বস</string>
+    <string name="greeting_evening">শুভ সন্ধ্যা, বস</string>
+    <string name="mic_ready">মাইক প্রস্তুত</string>
+
+    <string name="chat_title">চ্যাট</string>
+    <string name="chat_coming_soon">চ্যাট Phase 2-এ চালু হবে</string>
+
+    <string name="voice_title">ভয়েস</string>
+    <string name="voice_hint">কথা বলা Phase 2-এ চালু হবে</string>
+
+    <string name="updates_title">আপডেট</string>
+    <string name="updates_subtitle">OBAK AI-এর খবর ও ঘোষণা</string>
+    <string name="update_phase1_title">Phase 1: UI শেল</string>
+    <string name="update_phase1_desc">Home, Chat, Settings ও Updates স্ক্রিন তৈরি হয়েছে।</string>
+
+    <string name="settings_title">সেটিংস</string>
+    <string name="settings_subtitle">সিস্টেম পছন্দ ও কনফিগারেশন</string>
+    <string name="section_voice_persona">ভয়েস &amp; পার্সোনা</string>
+    <string name="desc_voice_persona">Persona: Girlfriend · ভয়েস: Kore</string>
+    <string name="section_brain">ব্রেন (Gemini)</string>
+    <string name="desc_brain">Gemini API · মডেল: gemini-2.0-flash</string>
+    <string name="section_device">ডিভাইস কন্ট্রোল</string>
+    <string name="desc_device">অ্যাপ, ইউটিউব গান, অ্যালার্ম, স্ক্রিন অ্যাকশন</string>
+    <string name="section_coding">কোডিং</string>
+    <string name="desc_coding">অ্যাপের বর্ণনা দিন, OBAK কোড বানাবে</string>
+    <string name="section_appearance">থিম &amp; প্রাইভেসি</string>
+    <string name="desc_appearance">থিম: Sunset · ডেটা ও প্রাইভেসি</string>
+</resources>

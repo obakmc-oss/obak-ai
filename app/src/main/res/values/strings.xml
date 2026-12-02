@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OBAK AI</string>
+
+    <string name="nav_home">Home</string>
+    <string name="nav_chat">Chat</string>
+    <string name="nav_mic">Mic</string>
+    <string name="nav_settings">Settings</string>
+    <string name="nav_updates">Updates</string>
+
+    <string name="greeting_morning">Good morning, Boss</string>
+    <string name="greeting_day">Good afternoon, Boss</string>
+    <string name="greeting_evening">Good evening, Boss</string>
+    <string name="mic_ready">MIC READY</string>
+
+    <string name="chat_title">Chat</string>
+    <string name="chat_coming_soon">Chat will be enabled in Phase 2</string>
+
+    <string name="voice_title">Voice</string>
+    <string name="voice_hint">Voice conversation arrives in Phase 2</string>
+
+    <string name="updates_title">Updates</string>
+    <string name="updates_subtitle">OBAK AI updates and announcements</string>
+    <string name="update_phase1_title">Phase 1: UI shell</string>
+    <string name="update_phase1_desc">Home, Chat, Settings and Updates screens are in place.</string>
+
+    <string name="settings_title">Settings</string>
+    <string name="settings_subtitle">System preferences and configuration</string>
+    <string name="section_voice_persona">Voice &amp; Persona</string>
+    <string name="desc_voice_persona">Persona: Girlfriend · Voice: Kore</string>
+    <string name="section_brain">Brain (Gemini)</string>
+    <string name="desc_brain">Gemini API · model: gemini-2.0-flash</string>
+    <string name="section_device">Device Control</string>
+    <string name="desc_device">Apps, YouTube music, alarms, screen actions</string>
+    <string name="section_coding">Coding</string>
+    <string name="desc_coding">Describe an app and OBAK will build it</string>
+    <string name="section_appearance">Appearance &amp; Privacy</string>
+    <string name="desc_appearance">Theme: Sunset · Data and privacy</string>
+</resources>
