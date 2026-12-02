@@ -192,64 +192,7 @@ fun ElevenTestButton() {
         }
     }
 }
-@Composable
-fun OpenAiTestCard() {
-    val context = LocalContext.current
-    var msg by remember { mutableStateOf("") }
-    val scope = rememberCoroutineScope()
 
-    Column(
-        modifier = Modifier
-            .fillMaxWidth()
-            .padding(vertical = 8.dp)
-            .background(CardBg, RoundedCornerShape(16.dp))
-            .border(1.dp, CardBorder.copy(alpha = 0.5f), RoundedCornerShape(16.dp))
-            .padding(16.dp)
-    ) {
-        Text(
-            text = "OpenAI কণ্ঠ পরীক্ষা",
-            color = CardBorder,
-            fontWeight = FontWeight.Bold,
-            fontSize = 16.sp
-        )
-        Spacer(modifier = Modifier.height(8.dp))
-        Text(
-            text = "প্রতিটি কণ্ঠ একে একে শুনে পছন্দ জানান।",
-            color = SoftText,
-            fontSize = 12.sp
-        )
-        Spacer(modifier = Modifier.height(10.dp))
-
-        com.obak.ai.brain.OpenAiTest.VOICES.forEach { v ->
-            Text(
-                text = "কণ্ঠ: $v শুনুন",
-                color = CardBorder,
-                fontWeight = FontWeight.Bold,
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .clickable {
-                        msg = "$v বাজছে..."
-                        scope.launch {
-                            val r = withContext(Dispatchers.IO) {
-                                com.obak.ai.brain.OpenAiTest.speakAndTime(
-                                    context,
-                                    v,
-                                    "হ্যালো, আমি অবাক। তুমি কেমন আছো? আজ আমি তোমাকে কীভাবে সাহায্য করতে পারি?"
-                                )
-                            }
-                            msg = r
-                        }
-                    }
-                    .padding(vertical = 8.dp)
-            )
-        }
-
-        if (msg.isNotBlank()) {
-            Spacer(modifier = Modifier.height(6.dp))
-            Text(text = msg, color = Color.White, fontSize = 12.sp)
-        }
-    }
-}
 @Composable
 fun TtsTestCard(apiKey: String?) {
     val context = LocalContext.current
