@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OBAK AI — ডাউনলোড</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; font-family: system-ui, sans-serif;
+    background: #05090F; color: #E5E7EB; line-height: 1.6;
+  }
+  .wrap { max-width: 640px; margin: 0 auto; padding: 24px 18px 48px; }
+  h1 { color: #22D3EE; margin: 8px 0 4px; font-size: 28px; }
+  h2 { color: #22D3EE; font-size: 18px; margin-top: 28px; }
+  .sub { color: #94A3B8; margin: 0 0 20px; }
+  .card {
+    background: #0B1620; border: 1px solid #1B3440;
+    border-radius: 14px; padding: 16px 18px; margin-top: 14px;
+  }
+  .btn {
+    display: block; text-align: center; text-decoration: none;
+    background: #22D3EE; color: #05090F; font-weight: 700;
+    padding: 14px; border-radius: 12px; margin-top: 10px;
+  }
+  .btn.alt { background: transparent; color: #22D3EE; border: 1px solid #22D3EE; }
+  ol, ul { padding-left: 20px; }
+  li { margin-bottom: 6px; }
+  code {
+    background: #0E151D; border: 1px solid #1B3440; border-radius: 6px;
+    padding: 2px 6px; word-break: break-all; font-size: 13px;
+  }
+  .warn { border-color: #F87171; }
+  .muted { color: #94A3B8; font-size: 14px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <h1>OBAK AI</h1>
+  <p class="sub">বাংলা-প্রথম AI সহকারী অ্যাপ। সর্বশেষ সংস্করণ ডাউনলোড করুন।</p>
+
+  <div class="card">
+    <strong>সর্বশেষ ভার্সন: v1.0.1</strong>
+    <a class="btn" href="https://github.com/obakmc-oss/obak-ai/releases/latest/download/app-release.apk">
+      ⬇ APK ডাউনলোড করুন
+    </a>
+    <p class="muted">শুধু <code>app-release.apk</code> ফাইলটি নিন। <code>OBAK.AI.apk</code> পুরনো, ওটা নেবেন না।</p>
+  </div>
+
+  <h2>ইনস্টলের ধাপ</h2>
+  <div class="card">
+    <ol>
+      <li>উপরের বোতামে চাপুন, ডাউনলোড শুরু হবে।</li>
+      <li>ডাউনলোড শেষ হলে ফাইলটি খুলুন।</li>
+      <li>ফোন "অজানা উৎস" অনুমতি চাইলে ব্রাউজার বা ফাইল ম্যানেজারকে অনুমতি দিন।</li>
+      <li><strong>Install</strong> চাপুন।</li>
+      <li>আগে কোনো OBAK থাকলে আগে সেটি আনইনস্টল করে নতুনটি ইনস্টল করুন।</li>
+    </ol>
+  </div>
+
+  <h2>Play Protect সতর্কতা এলে</h2>
+  <div class="card warn">
+    <p>অ্যাপটি Google Play-তে নেই, তাই Play Protect নতুন বা অপরিচিত অ্যাপ হিসেবে সতর্কতা দেখাতে পারে। এটি অ্যাপের ক্ষতির প্রমাণ নয়। সতর্কতা এলে ইনস্টল না করা আপনার সিদ্ধান্ত। এই অ্যাপের কোড সম্পূর্ণ খোলা (open source), যে কেউ দেখতে পারে।</p>
+    <p class="muted">সতর্কতা বন্ধ বা এড়ানোর কোনো নির্দেশনা এখানে নেই।</p>
+  </div>
+
+  <h2>নিরাপত্তা যাচাই (SHA-256)</h2>
+  <div class="card">
+    <p>ডাউনলোড করা ফাইলের চেকসাম মিলিয়ে নিতে পারেন। সর্বশেষ মান GitHub Release পাতায় দেখুন।</p>
+    <p class="muted">মান মেলাতে ফোনের "File hash" বা Termux-এ <code>sha256sum app-release.apk</code> ব্যবহার করুন।</p>
+  </div>
+
+  <h2>আপডেট পেতে (Obtainium)</h2>
+  <div class="card">
+    <ol>
+      <li>Obtainium অ্যাপ ইনস্টল করুন (GitHub বা F-Droid থেকে)।</li>
+      <li>Obtainium খুলে <strong>Add app</strong> চাপুন।</li>
+      <li>এই লিংক দিন: <code>https://github.com/obakmc-oss/obak-ai</code></li>
+      <li><strong>Add</strong> চাপুন। নতুন ভার্সন এলে Obtainium জানাবে।</li>
+    </ol>
+    <a class="btn alt" href="https://github.com/obakmc-oss/obak-ai/releases">সব রিলিজ দেখুন</a>
+  </div>
+
+  <h2>গুরুত্বপূর্ণ</h2>
+  <div class="card">
+    <ul>
+      <li>ইনস্টলের পর Settings-এ নিজের Gemini API key বসান। কোনো key অ্যাপে দেওয়া নেই।</li>
+      <li>অ্যাপ ব্যবহারে Gmail দিয়ে লগইন করতে হবে।</li>
+      <li>সোর্স কোড ও লাইসেন্স (MIT): <a href="https://github.com/obakmc-oss/obak-ai" style="color:#22D3EE">GitHub</a></li>
+    </ul>
+  </div>
+
+  <p class="muted" style="margin-top:28px">© OBAK AI</p>
+</div>
+</body>
+</html>
