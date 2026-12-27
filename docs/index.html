@@ -1,98 +1,273 @@
 <!DOCTYPE html>
 <html lang="bn">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>OBAK AI — ডাউনলোড</title>
-<style>
-  :root { color-scheme: dark; }
-  * { box-sizing: border-box; }
-  body {
-    margin: 0; font-family: system-ui, sans-serif;
-    background: #05090F; color: #E5E7EB; line-height: 1.6;
-  }
-  .wrap { max-width: 640px; margin: 0 auto; padding: 24px 18px 48px; }
-  h1 { color: #22D3EE; margin: 8px 0 4px; font-size: 28px; }
-  h2 { color: #22D3EE; font-size: 18px; margin-top: 28px; }
-  .sub { color: #94A3B8; margin: 0 0 20px; }
-  .card {
-    background: #0B1620; border: 1px solid #1B3440;
-    border-radius: 14px; padding: 16px 18px; margin-top: 14px;
-  }
-  .btn {
-    display: block; text-align: center; text-decoration: none;
-    background: #22D3EE; color: #05090F; font-weight: 700;
-    padding: 14px; border-radius: 12px; margin-top: 10px;
-  }
-  .btn.alt { background: transparent; color: #22D3EE; border: 1px solid #22D3EE; }
-  ol, ul { padding-left: 20px; }
-  li { margin-bottom: 6px; }
-  code {
-    background: #0E151D; border: 1px solid #1B3440; border-radius: 6px;
-    padding: 2px 6px; word-break: break-all; font-size: 13px;
-  }
-  .warn { border-color: #F87171; }
-  .muted { color: #94A3B8; font-size: 14px; }
-</style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OBAK AI — বাংলা পার্সোনাল AI অ্যাসিস্ট্যান্ট</title>
+  <meta name="description" content="বাংলা-প্রথম ভয়েস AI সহকারী। Voice Guardian কণ্ঠ সুরক্ষা, ১০+ কাজের লাইভ এজেন্ট, কুরআন ও সম্পূর্ণ ফোন নিয়ন্ত্রণ।" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #070b14;
+      --card: rgba(15, 23, 42, 0.78);
+      --border: rgba(148, 163, 184, 0.18);
+      --cyan: #22d3ee;
+      --green: #4ade80;
+      --purple: #8b5cf6;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Hind Siliguri', system-ui, -apple-system, sans-serif;
+      background:
+        radial-gradient(circle at 12% 8%, rgba(34, 211, 238, 0.15), transparent 36%),
+        radial-gradient(circle at 88% 14%, rgba(139, 92, 246, 0.18), transparent 38%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .wrap { max-width: 960px; margin: 0 auto; padding: 18px 16px 54px; }
+    .nav {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 10px 16px; border-radius: 14px;
+      background: rgba(15, 23, 42, 0.7); border: 1px solid var(--border);
+      backdrop-filter: blur(10px); margin-bottom: 24px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 1.08rem; }
+    .dot { width: 11px; height: 11px; border-radius: 50%; background: linear-gradient(135deg, var(--cyan), var(--green)); box-shadow: 0 0 12px var(--cyan); }
+    .nav a { color: var(--muted); text-decoration: none; font-size: 0.92rem; margin-left: 14px; }
+    .nav a:hover { color: var(--cyan); }
+
+    .hero {
+      text-align: center; padding: 34px 18px; border-radius: 24px;
+      background: linear-gradient(160deg, rgba(15, 23, 42, 0.92), rgba(15, 23, 42, 0.58));
+      border: 1px solid rgba(34, 211, 238, 0.25);
+      box-shadow: 0 20px 55px rgba(0, 0, 0, 0.45);
+      margin-bottom: 28px;
+    }
+    .orb {
+      width: 90px; height: 90px; margin: 0 auto 16px; border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-weight: 700; font-size: 1.15rem; letter-spacing: 1.5px; color: #fff;
+      background: radial-gradient(circle at 30% 30%, rgba(255,255,255,0.28), rgba(34,211,238,0.24) 55%, rgba(139,92,246,0.3));
+      border: 2px solid rgba(34, 211, 238, 0.6);
+      box-shadow: 0 0 34px rgba(34, 211, 238, 0.38);
+      animation: pulse 3s ease-in-out infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.06); box-shadow: 0 0 46px rgba(74, 222, 128, 0.45); }
+    }
+    .badges { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-bottom: 12px; }
+    .pill {
+      padding: 4px 12px; border-radius: 999px; font-size: 0.84rem; font-weight: 600;
+      background: rgba(34, 211, 238, 0.12); border: 1px solid rgba(34, 211, 238, 0.32); color: var(--cyan);
+    }
+    .pill.green { background: rgba(74, 222, 128, 0.12); border-color: rgba(74, 222, 128, 0.32); color: var(--green); }
+    h1 {
+      font-size: clamp(1.9rem, 5vw, 2.7rem); font-weight: 700;
+      background: linear-gradient(90deg, #fff, var(--cyan), #c4b5fd);
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+      margin-bottom: 8px;
+    }
+    .sub { color: var(--muted); max-width: 580px; margin: 0 auto 22px; font-size: 1.03rem; }
+    .btns { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-bottom: 12px; }
+    .btn-main {
+      display: inline-flex; align-items: center; gap: 8px; padding: 13px 26px; border-radius: 14px;
+      background: linear-gradient(135deg, var(--cyan), var(--purple));
+      color: #fff; text-decoration: none; font-weight: 700; font-size: 1.02rem;
+      box-shadow: 0 10px 26px rgba(34, 211, 238, 0.25);
+    }
+    .btn-sub {
+      display: inline-flex; align-items: center; gap: 8px; padding: 12px 18px; border-radius: 14px;
+      background: rgba(255,255,255,0.05); border: 1px solid var(--border);
+      color: var(--text); text-decoration: none; font-weight: 600; font-size: 0.95rem;
+    }
+    .note { font-size: 0.88rem; color: #cbd5e1; }
+    .note code { background: rgba(34, 211, 238, 0.14); color: var(--cyan); padding: 2px 6px; border-radius: 6px; }
+
+    .title {
+      font-size: 1.28rem; font-weight: 700; margin: 30px 0 14px;
+      display: flex; align-items: center; gap: 10px;
+    }
+    .title::before {
+      content: ""; width: 5px; height: 20px; border-radius: 4px;
+      background: linear-gradient(180deg, var(--cyan), var(--purple));
+    }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 16px; }
+    .card h3 { font-size: 1.04rem; margin: 6px 0; color: #fff; }
+    .card p { font-size: 0.92rem; color: var(--muted); }
+    .icon { font-size: 1.45rem; }
+
+    .steps { display: grid; gap: 10px; }
+    .step {
+      display: flex; gap: 12px; align-items: flex-start;
+      background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 14px;
+    }
+    .num {
+      min-width: 28px; height: 28px; border-radius: 50%; display: flex; align-items: center; justify-content: center;
+      font-weight: 700; font-size: 0.9rem; background: rgba(34, 211, 238, 0.16); color: var(--cyan);
+    }
+
+    .warn {
+      margin-top: 16px; padding: 14px 16px; border-radius: 14px;
+      background: rgba(245, 158, 11, 0.10); border: 1px solid rgba(245, 158, 11, 0.35);
+      font-size: 0.92rem; color: #fde68a;
+    }
+    .copy-box {
+      display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;
+      background: #0b1120; border: 1px solid var(--border); border-radius: 12px;
+      padding: 10px 14px; margin-top: 10px; font-size: 0.85rem; color: #cbd5e1; word-break: break-all;
+    }
+    .copy-btn {
+      padding: 6px 12px; border-radius: 8px; border: 1px solid rgba(34,211,238,0.4);
+      background: rgba(34,211,238,0.14); color: var(--cyan); font-weight: 600; cursor: pointer; font-family: inherit;
+    }
+    footer {
+      text-align: center; margin-top: 38px; padding-top: 18px;
+      border-top: 1px solid var(--border); color: var(--muted); font-size: 0.88rem;
+    }
+    footer a { color: var(--cyan); text-decoration: none; }
+  </style>
 </head>
 <body>
-<div class="wrap">
+  <div class="wrap">
+    <nav class="nav">
+      <div class="brand"><span class="dot"></span><span>OBAK AI</span></div>
+      <div>
+        <a href="#features">সুবিধাসমূহ</a>
+        <a href="#install">ইনস্টল</a>
+        <a href="https://github.com/obakmc-oss/obak-ai" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </nav>
 
-  <h1>OBAK AI</h1>
-  <p class="sub">বাংলা-প্রথম AI সহকারী অ্যাপ। সর্বশেষ সংস্করণ ডাউনলোড করুন।</p>
+    <section class="hero">
+      <div class="orb">OBAK</div>
+      <div class="badges">
+        <span class="pill" id="verBadge">সর্বশেষ ভার্সন লোড হচ্ছে...</span>
+        <span class="pill green" id="sizeBadge">Android 8.0+ · arm64</span>
+      </div>
+      <h1>OBAK AI</h1>
+      <p class="sub">বাংলা-প্রথম বুদ্ধিমান পার্সোনাল ভয়েস অ্যাসিস্ট্যান্ট — আপনার কণ্ঠ চিনে কথা বলে, ফোনের কাজ করে এবং লাইভ এজেন্ট হিসেবে অ্যাপ চালায়।</p>
+      <div class="btns">
+        <a class="btn-main" id="dlBtn" href="https://github.com/obakmc-oss/obak-ai/releases/latest" target="_blank" rel="noopener">⬇ APK ডাউনলোড করুন</a>
+        <a class="btn-sub" href="https://github.com/obakmc-oss/obak-ai/releases" target="_blank" rel="noopener">সব Releases দেখুন</a>
+      </div>
+      <p class="note">ইনস্টলের জন্য সরাসরি <code>app-release.apk</code> ডাউনলোড করুন।</p>
+    </section>
 
-  <div class="card">
-    <strong>সর্বশেষ ভার্সন: v1.0.1</strong>
-    <a class="btn" href="https://github.com/obakmc-oss/obak-ai/releases/latest/download/app-release.apk">
-      ⬇ APK ডাউনলোড করুন
-    </a>
-    <p class="muted">শুধু <code>app-release.apk</code> ফাইলটি নিন। <code>OBAK.AI.apk</code> পুরনো, ওটা নেবেন না।</p>
+    <h2 class="title" id="features">মূল সুবিধাসমূহ</h2>
+    <div class="grid">
+      <div class="card">
+        <div class="icon">🎙️</div>
+        <h3>Voice Guardian (কণ্ঠ লক)</h3>
+        <p>3D-Speaker CAM++, GTCRN ও Silero VAD দিয়ে অফলাইনেই শুধু আপনার কণ্ঠ (আস্তে, জোরে বা দূর থেকে) চিনে নেয় এবং অন্য কারো কথা বাদ দেয়।</p>
+      </div>
+      <div class="card">
+        <div class="icon">⚡</div>
+        <h3>১০+ কাজের লাইভ এজেন্ট</h3>
+        <p>একসাথে একাধিক অ্যাপ (Facebook, YouTube, TikTok) খুলে প্রোফাইল ও স্ক্রিন দেখে এসে ভাসমান লাইভ স্ট্যাটাসসহ পুরো রিপোর্ট দেয়।</p>
+      </div>
+      <div class="card">
+        <div class="icon">🫧</div>
+        <h3>ভাসমান OBAK বাবল</h3>
+        <p>অন্য যেকোনো অ্যাপের ওপরে ভাসমান বাবল ও স্ট্যাটাস ব্যানার থাকে, যাতে কী কাজ চলছে তা লাইভ দেখা যায়।</p>
+      </div>
+      <div class="card">
+        <div class="icon">📱</div>
+        <h3>সম্পূর্ণ ফোন নিয়ন্ত্রণ</h3>
+        <p>কল করা/ধরা, SMS, WhatsApp, টর্চ, ভলিউম, অ্যালার্ম, স্ক্রিন পড়া/টাইপ, ক্যামেরা ও বাংলা হিসাব-খাতা সবই ভয়েসে চলে।</p>
+      </div>
+      <div class="card">
+        <div class="icon">🕌</div>
+        <h3>কুরআন ও ইসলামিক গাইড</h3>
+        <p>আসল কারীর কণ্ঠে তেলাওয়াত, সূরা/আয়াতের নির্ভুল বাংলা অর্থ, দোয়া ও ইসলামিক প্রশ্নের নির্ভরযোগ্য উত্তর।</p>
+      </div>
+      <div class="card">
+        <div class="icon">🔒</div>
+        <h3>গোপনীয়তা ও নিজের API Key</h3>
+        <p>আপনার Gemini API Key ও ভয়েসপ্রিন্ট ফোনের ভেতরেই Android Keystore দিয়ে এনক্রিপ্টেড অবস্থায় নিরাপদ থাকে।</p>
+      </div>
+    </div>
+
+    <h2 class="title" id="install">ডাউনলোড ও সেটআপ করার নিয়ম</h2>
+    <div class="steps">
+      <div class="step">
+        <div class="num">১</div>
+        <div><strong>APK ডাউনলোড ও ইনস্টল:</strong> ওপরের <em>APK ডাউনলোড করুন</em> বাটনে চাপ দিয়ে <code>app-release.apk</code> নামিয়ে ফোনে ইনস্টল করুন।</div>
+      </div>
+      <div class="step">
+        <div class="num">২</div>
+        <div><strong>Gemini API Key সেট করুন:</strong> অ্যাপ খুলে Settings থেকে আপনার Google AI Studio-র ফ্রি Gemini API Key বসিয়ে <em>Save &amp; Apply</em> চাপুন।</div>
+      </div>
+      <div class="step">
+        <div class="num">৩</div>
+        <div><strong>৬ ধাপে নিজের কণ্ঠ সেভ করুন:</strong> Settings-এর <em>Voice Guardian</em> থেকে আপনার কণ্ঠ (হাতে, টেবিলে, জোরে, আস্তে) রেকর্ড করে লক চালু করুন।</div>
+      </div>
+      <div class="step">
+        <div class="num">৪</div>
+        <div><strong>অনুমতি অন করুন:</strong> অটো-কাজের জন্য ফোনের <em>Accessibility &gt; OBAK স্ক্রিন</em> এবং ভাসমান বাবলের জন্য <em>Display over other apps</em> চালু রাখুন।</div>
+      </div>
+    </div>
+
+    <div class="warn">
+      ⚠️ <strong>Play Protect সতর্কতা দেখলে:</strong> Play Store-এর বাইরের APK হওয়ায় Android সতর্কতা দেখাতে পারে। সেক্ষেত্রে <em>More details &gt; Install anyway</em> চাপুন। চাইলে নিচের SHA-256 কমান্ড দিয়ে ফাইল যাচাই করতে পারেন।
+    </div>
+
+    <h2 class="title">অটো আপডেট ও ফাইল যাচাই (ঐচ্ছিক)</h2>
+    <div class="card">
+      <p><strong>Obtainium অ্যাপ দিয়ে অটো-আপডেট পেতে</strong> এই রিপো লিংকটি কপি করে Obtainium-এ যোগ করুন:</p>
+      <div class="copy-box">
+        <span id="repoUrl">https://github.com/obakmc-oss/obak-ai</span>
+        <button class="copy-btn" onclick="copyText('repoUrl', this)">কপি</button>
+      </div>
+      <p style="margin-top:12px;"><strong>SHA-256 চেকসাম যাচাই (টার্মিনাল):</strong></p>
+      <div class="copy-box">
+        <span id="shaCmd">sha256sum app-release.apk</span>
+        <button class="copy-btn" onclick="copyText('shaCmd', this)">কপি</button>
+      </div>
+    </div>
+
+    <footer>
+      <p>OBAK AI · <a href="https://github.com/obakmc-oss/obak-ai" target="_blank" rel="noopener">সোর্স ও রিলিজ (GitHub)</a> · MIT লাইসেন্স</p>
+    </footer>
   </div>
 
-  <h2>ইনস্টলের ধাপ</h2>
-  <div class="card">
-    <ol>
-      <li>উপরের বোতামে চাপুন, ডাউনলোড শুরু হবে।</li>
-      <li>ডাউনলোড শেষ হলে ফাইলটি খুলুন।</li>
-      <li>ফোন "অজানা উৎস" অনুমতি চাইলে ব্রাউজার বা ফাইল ম্যানেজারকে অনুমতি দিন।</li>
-      <li><strong>Install</strong> চাপুন।</li>
-      <li>আগে কোনো OBAK থাকলে আগে সেটি আনইনস্টল করে নতুনটি ইনস্টল করুন।</li>
-    </ol>
-  </div>
+  <script>
+    function copyText(id, btn) {
+      const txt = document.getElementById(id).textContent.trim();
+      navigator.clipboard?.writeText(txt).then(() => {
+        const old = btn.textContent;
+        btn.textContent = "কপি হয়েছে ✓";
+        setTimeout(() => { btn.textContent = old; }, 1600);
+      });
+    }
 
-  <h2>Play Protect সতর্কতা এলে</h2>
-  <div class="card warn">
-    <p>অ্যাপটি Google Play-তে নেই, তাই Play Protect নতুন বা অপরিচিত অ্যাপ হিসেবে সতর্কতা দেখাতে পারে। এটি অ্যাপের ক্ষতির প্রমাণ নয়। সতর্কতা এলে ইনস্টল না করা আপনার সিদ্ধান্ত। এই অ্যাপের কোড সম্পূর্ণ খোলা (open source), যে কেউ দেখতে পারে।</p>
-    <p class="muted">সতর্কতা বন্ধ বা এড়ানোর কোনো নির্দেশনা এখানে নেই।</p>
-  </div>
-
-  <h2>নিরাপত্তা যাচাই (SHA-256)</h2>
-  <div class="card">
-    <p>ডাউনলোড করা ফাইলের চেকসাম মিলিয়ে নিতে পারেন। সর্বশেষ মান GitHub Release পাতায় দেখুন।</p>
-    <p class="muted">মান মেলাতে ফোনের "File hash" বা Termux-এ <code>sha256sum app-release.apk</code> ব্যবহার করুন।</p>
-  </div>
-
-  <h2>আপডেট পেতে (Obtainium)</h2>
-  <div class="card">
-    <ol>
-      <li>Obtainium অ্যাপ ইনস্টল করুন (GitHub বা F-Droid থেকে)।</li>
-      <li>Obtainium খুলে <strong>Add app</strong> চাপুন।</li>
-      <li>এই লিংক দিন: <code>https://github.com/obakmc-oss/obak-ai</code></li>
-      <li><strong>Add</strong> চাপুন। নতুন ভার্সন এলে Obtainium জানাবে।</li>
-    </ol>
-    <a class="btn alt" href="https://github.com/obakmc-oss/obak-ai/releases">সব রিলিজ দেখুন</a>
-  </div>
-
-  <h2>গুরুত্বপূর্ণ</h2>
-  <div class="card">
-    <ul>
-      <li>ইনস্টলের পর Settings-এ নিজের Gemini API key বসান। কোনো key অ্যাপে দেওয়া নেই।</li>
-      <li>অ্যাপ ব্যবহারে Gmail দিয়ে লগইন করতে হবে।</li>
-      <li>সোর্স কোড ও লাইসেন্স (MIT): <a href="https://github.com/obakmc-oss/obak-ai" style="color:#22D3EE">GitHub</a></li>
-    </ul>
-  </div>
-
-  <p class="muted" style="margin-top:28px">© OBAK AI</p>
-</div>
+    fetch("https://api.github.com/repos/obakmc-oss/obak-ai/releases/latest")
+      .then(r => r.ok ? r.json() : null)
+      .then(data => {
+        if (!data) return;
+        const ver = document.getElementById("verBadge");
+        const sizeEl = document.getElementById("sizeBadge");
+        const dlBtn = document.getElementById("dlBtn");
+        if (data.tag_name) ver.textContent = "সর্বশেষ: " + data.tag_name;
+        const assets = data.assets || [];
+        const apk = assets.find(a => /app-release\.apk$/i.test(a.name))
+          || assets.find(a => /\.apk$/i.test(a.name))
+          || assets[0];
+        if (apk) {
+          dlBtn.href = apk.browser_download_url;
+          const mb = (apk.size / (1024 * 1024)).toFixed(1);
+          sizeEl.textContent = apk.name + " · " + mb + " MB";
+        }
+      })
+      .catch(() => {
+        document.getElementById("verBadge").textContent = "GitHub Release";
+      });
+  </script>
 </body>
 </html>
